@@ -27,7 +27,7 @@
 
 ## 📖 Overview
 
-**InkTwin** (also known as **Ink Twin** or **Ink-Twin**) is an open-source, mobile-first AI studio designed to bridge digital text with natural handwriting. 
+**InkTwin** (also known as **Ink Twin** or **Ink-Twin**) is an open-source, mobile-first AI studio designed to bridge digital text with natural handwriting.
 
 Whether you need to **convert text to realistic handwritten notes**, **create a custom downloadable `.ttf` font from your own handwriting**, or use an **AI study helper to solve homework and write assignments in your personal handwriting**, InkTwin handles the entire pipeline 100% client-side with zero desktop installation.
 
@@ -116,6 +116,15 @@ npm run build
 * **100% Client-Side Processing**: All vectorization, glyph extraction, and `.ttf` font compilation run locally inside your browser sandbox.
 * **Zero Cloud Storage of Handwriting**: Your personal handwriting samples never touch remote servers.
 * **Bring Your Own Key (BYOK)**: AI Homework features connect directly to your Gemini API key from the browser.
+* **Vulnerability Reporting**: Please see [`SECURITY.md`](./SECURITY.md) for our responsible disclosure policy.
+
+---
+
+## 🤝 Community & Governance
+
+* **Contributing**: Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for local setup, PR guidelines, and design standards.
+* **Governance**: Read [`GOVERNANCE.md`](./GOVERNANCE.md) for project roles, decision-making, and release policy.
+* **Code of Conduct**: All contributors and community members are expected to follow [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md).
 
 ---
 

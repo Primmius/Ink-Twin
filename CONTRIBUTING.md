@@ -64,3 +64,5 @@ By submitting a Pull Request, issue, patch, or code contribution to the InkTwin 
 ## 💬 Community & Support
 * Issues & Feature Requests: [GitHub Issues](https://github.com/Primmius/Ink-Twin/issues)
 * Security Reports: Please refer to [`SECURITY.md`](./SECURITY.md)
+* Project Governance: Please refer to [`GOVERNANCE.md`](./GOVERNANCE.md)
+* Code of Conduct: Please refer to [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
